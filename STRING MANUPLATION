@@ -1,1 +1,773 @@
+# 🐍 Python String Manipulation
 
+### 36 Programming Challenges | Beginner to Advanced
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Programs-36-8A2BE2?style=for-the-badge](https://img.shields.io/badge/Programs-36-8A2BE2?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Level-Beginner%20%7C%20Intermediate%20%7C%20Advanced-00B894?style=for-the-badge](https://img.shields.io/badge/Level-Beginner%20%7C%20Intermediate%20%7C%20Advanced-00B894?style=for-the-badge)" />
+\</p>
+
+\<p align="center">
+&#x20; \<b>Think logically. Write clean code. Solve problems.\</b>
+\</p>
+
+---
+
+## ✦ About This Repository
+
+Welcome to my **Python String Manipulation** collection!
+
+This repository contains 36 carefully organized Python programming exercises focused on understanding strings, improving logical thinking, and developing practical problem-solving skills.
+
+Each program focuses on a specific string operation, starting with basic concepts and gradually progressing towards more challenging problems.
+
+## 📌 Repository Overview
+
+| Category                          | Programs |
+| :-------------------------------- | :------: |
+| Basic String Operations           |   01–09  |
+| Reversal & Case Conversion        |   10–17  |
+| Cleaning & Character Manipulation |   18–28  |
+| Searching & Comparison            |   29–33  |
+| Validation & Advanced Operations  |   34–36  |
+| **Total**                         |  **36**  |
+
+---
+
+## 📚 Table of Contents
+
+\<details open>
+\<summary>\<b>01 — Basic String Operations\</b> (01–09)\</summary>
+
+1. [Calculate String Length](#01-calculate-the-length-of-a-string)
+2. [Character Frequency](#02-count-character-frequency)
+3. [Replace Repeated Characters](#03-replace-repeated-characters)
+4. [Swap First Two Characters](#04-swap-first-two-characters)
+5. [Remove Character at Nth Index](#05-remove-character-at-nth-index)
+6. [Exchange First and Last Characters](#06-exchange-first-and-last-characters)
+7. [Remove Odd Index Characters](#07-remove-odd-index-characters)
+8. [Count Word Occurrences](#08-count-word-occurrences)
+9. [Uppercase and Lowercase Conversion](#09-uppercase-and-lowercase-conversion)
+
+\</details>
+
+\<details>
+\<summary>\<b>02 — Reversal & Case Conversion\</b> (10–17)\</summary>
+
+10. Reverse if Length Is a Multiple of Four
+11. Check Uppercase Characters in First Four Positions
+12. Lexicographical Sorting
+13. Remove Newline Characters
+14. Check String Prefix
+15. Add Prefix to Every Line
+16. Reverse a String
+17. Reverse Words in a String
+
+\</details>
+
+\<details>
+\<summary>\<b>03 — Cleaning & Character Manipulation\</b> (18–28)\</summary>
+
+18. Remove Vowels
+19. Convert String into a List
+20. Swap Commas and Dots
+21. Find Non-Repeating Characters
+22. Find First Repeated Word
+23. Remove Spaces
+24. Remove Duplicate Characters
+25. Sum of Digits
+26. Remove Consecutive Duplicates
+27. Concatenate Uncommon Characters
+28. Move Spaces to the Front
+
+\</details>
+
+\<details>
+\<summary>\<b>04 — Searching & Comparison\</b> (29–33)\</summary>
+
+29. Find Smallest and Largest Words
+30. Find Substring Index
+31. Swap Character Cases
+32. Delete Specified Character
+33. Find Common Characters
+
+\</details>
+
+\<details> \<summary>\<b>05 — Validation & Advanced Operations\</b> (34–36)\</summary>
+
+34. String Validation
+35. Remove Duplicate Words
+36. Remove Punctuation Marks
+
+\</details>
+
+---
+
+# 💻 Programming Challenges
+
+## 🟢 01 — Basic String Operations
+
+### 01. Calculate the Length of a String
+
+**Problem:** Write a Python program to calculate the total number of characters in a given string.
+
+**Sample Output**
+
+```text
+Tutor Joes
+Length of String = 10
+```
+
+### 02. Count Character Frequency
+
+**Problem:** Count how many times each character appears in a given string.
+
+**Input**
+
+```text
+Tutorjoes
+```
+
+**Output**
+
+```python
+{'t': 2, 'u': 1, 'o': 2, 'r': 1, 'j': 1, 'e': 1, 's': 1}
+```
+
+### 03. Replace Repeated Characters
+
+**Problem:** Replace repeated occurrences of characters with `@`, keeping the first occurrence unchanged.
+
+**Input**
+
+```text
+tutor joes
+```
+
+**Output**
+
+```text
+tu@or j@es
+```
+
+### 04. Swap First Two Characters
+
+**Problem:** Accept two strings, exchange their first two characters, and combine them with a space.
+
+**Input**
+
+```text
+First String : abc
+Second String : xyz
+```
+
+**Output**
+
+```text
+Before Swap = abc xyz
+After Swap  = xyc abz
+```
+
+### 05. Remove Character at Nth Index
+
+**Problem:** Remove a character from a given string using its index.
+
+**Input**
+
+```text
+String = Tutor Joes
+N = 2
+```
+
+**Output**
+
+```text
+Remove character = t
+After Remove = Tuor Joes
+```
+
+### 06. Exchange First and Last Characters
+
+**Problem:** Exchange the first and last characters of a given string.
+
+**Input**
+
+```text
+Python
+```
+
+**Output**
+
+```text
+nythoP
+```
+
+### 07. Remove Odd Index Characters
+
+**Problem:** Remove all characters located at odd indices.
+
+**Input**
+
+```text
+Computer Education
+```
+
+**Output**
+
+```text
+Cmue dcto
+```
+
+### 08. Count Word Occurrences
+
+**Problem:** Count the frequency of every word in a sentence.
+
+**Input**
+
+```text
+To change the overall look your document.
+To change the look available in the gallery
+```
+
+**Output**
+
+```python
+{
+    'To': 2,
+    'change': 2,
+    'the': 3,
+    'overall': 1,
+    'look': 2,
+    'your': 1,
+    'document.': 1,
+    'available': 1,
+    'in': 1,
+    'gallery': 1
+}
+```
+
+### 09. Uppercase and Lowercase Conversion
+
+**Problem:** Display a string in both uppercase and lowercase.
+
+**Input**
+
+```text
+Tutor Joes
+```
+
+**Output**
+
+```text
+Uppercase = TUTOR JOES
+Lowercase = tutor joes
+```
+
+---
+
+## 🔵 02 — Reversal & Case Conversion
+
+### 10. Reverse if Length Is a Multiple of Four
+
+**Problem:** Reverse a string only when its length is divisible by four.
+
+**Input / Output**
+
+```text
+Computer → retupmoC
+Science  → Science
+```
+
+### 11. Check Uppercase Characters in First Four Positions
+
+**Problem:** Convert the entire string to uppercase if at least two of its first four characters are uppercase.
+
+**Input / Output**
+
+```text
+ComPuTeR → COMPUTER
+Computer → Computer
+```
+
+### 12. Lexicographical Sorting
+
+**Problem:** Sort the characters of a string in lexicographical order.
+
+**Input**
+
+```text
+Tutor
+```
+
+**Output**
+
+```python
+['o', 'r', 'T', 't', 'u']
+```
+
+### 13. Remove Newline Characters
+
+**Problem:** Remove all `\n` characters from a string.
+
+**Output**
+
+```text
+Before:
+Tutor
+Joes
+Computer
+Education
+
+After:
+Tutor Joes Computer Education
+```
+
+### 14. Check String Prefix
+
+**Problem:** Check whether a string begins with a specified prefix.
+
+**Input**
+
+```text
+String = Tutor Joes Computer Education
+Prefix = Tu
+```
+
+**Output**
+
+```text
+True
+```
+
+### 15. Add Prefix to Every Line
+
+**Problem:** Add a specified prefix at the beginning of every line in a multiline string.
+
+**Input**
+
+```text
+Prefix = *
+```
+
+**Output**
+
+```text
+* Python is an interpreted language.
+* Python is object-oriented.
+* Python is powerful.
+```
+
+### 16. Reverse a String
+
+**Problem:** Reverse all characters in a given string.
+
+**Input**
+
+```text
+Python Exercises
+```
+
+**Output**
+
+```text
+sesicrexE nohtyP
+```
+
+### 17. Reverse Words in a String
+
+**Problem:** Reverse the order of words without reversing individual words.
+
+**Input**
+
+```text
+Tutor Joes Computer Educations
+```
+
+**Output**
+
+```text
+Educations Computer Joes Tutor
+```
+
+---
+
+## 🟣 03 — Cleaning & Character Manipulation
+
+### 18. Remove Vowels
+
+**Problem:** Remove all vowels (a, e, i, o, u) in both uppercase and lowercase.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```text
+T t r    J s    C m p t r    d c t n
+```
+
+### 19. Convert String into a List
+
+**Problem:** Convert a sentence into a list of individual words.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```python
+['Tutor', 'Joes', 'Computer', 'Education']
+```
+
+### 20. Swap Commas and Dots
+
+**Problem:** Replace commas with dots and dots with commas.
+
+**Input**
+
+```text
+23,2000.00
+```
+
+**Output**
+
+```text
+23.2000,00
+```
+
+### 21. Find Non-Repeating Characters
+
+**Problem:** Display only characters that appear exactly once.
+
+**Input**
+
+```text
+Tutor Joes
+```
+
+**Output**
+
+```text
+Tutr Jes
+```
+
+### 22. Find First Repeated Word
+
+**Problem:** Find the first word that appears more than once.
+
+**Input**
+
+```text
+Hello world ! Hello Tutor Joes
+```
+
+**Output**
+
+```text
+Hello
+```
+
+### 23. Remove Spaces
+
+**Problem:** Remove all spaces from a given string.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```text
+TutorJoesComputerEducation
+```
+
+### 24. Remove Duplicate Characters
+
+**Problem:** Remove repeated characters while preserving their first occurrence.
+
+**Input**
+
+```text
+String and String Function
+```
+
+**Output**
+
+```text
+String adFuco
+```
+
+### 25. Sum of Digits
+
+**Problem:** Extract all digits from a string and calculate their sum.
+
+**Input**
+
+```text
+Hello World 2345
+```
+
+**Output**
+
+```text
+14
+```
+
+### 26. Remove Consecutive Duplicates
+
+**Problem:** Remove consecutive repeated characters.
+
+**Input**
+
+```text
+AAAABBBBCCCC
+```
+
+**Output**
+
+```text
+ABC
+```
+
+### 27. Concatenate Uncommon Characters
+
+**Problem:** Combine characters that occur in only one of two given strings.
+
+**Input**
+
+```text
+String1 = ABCPQXYZ
+String2 = XYNZABMC
+```
+
+**Output**
+
+```text
+PQNM
+```
+
+### 28. Move Spaces to the Front
+
+**Problem:** Move every space to the beginning of a string while keeping the other characters in order.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```text
+        TutorJoesComputerEducation
+```
+
+---
+
+## 🟠 04 — Searching & Comparison
+
+### 29. Find Smallest and Largest Words
+
+**Problem:** Find the smallest and largest words based on character count.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```text
+Smallest word = Joes
+Largest word = Education
+```
+
+### 30. Find Substring Index
+
+**Problem:** Find the starting index of a specified substring. Display `Not found` if it does not exist.
+
+**Input**
+
+```text
+String = Python Exercises
+Substring = Ex
+```
+
+**Output**
+
+```text
+Index = 7
+```
+
+### 31. Swap Character Cases
+
+**Problem:** Convert uppercase letters into lowercase and vice versa.
+
+**Input**
+
+```text
+Tutor Joes Computer Education
+```
+
+**Output**
+
+```text
+tUTOR jOES cOMPUTER eDUCATION
+```
+
+### 32. Delete a Specified Character
+
+**Problem:** Remove all occurrences of a particular character.
+
+**Input**
+
+```text
+String = Tutor Joes Computer Education
+Character = t
+```
+
+**Output**
+
+```text
+Tuor Joes Compuer Educaion
+```
+
+### 33. Find Common Characters
+
+**Problem:** Find characters common to two strings while maintaining their original order.
+
+**Input**
+
+```text
+String1 = UpperCase
+String2 = LowerCase
+```
+
+**Output**
+
+```text
+erCase
+```
+
+---
+
+## 🔴 05 — Validation & Advanced Operations
+
+### 34. String Validation
+
+**Problem:** Check whether a string contains:
+
+- At least one uppercase letter.
+- At least one lowercase letter.
+- At least one digit.
+- At least eight characters.
+
+**Valid Input**
+
+```text
+Hello123
+```
+
+**Output**
+
+```text
+Valid string
+```
+
+**Invalid Input**
+
+```text
+Python
+```
+
+**Output**
+
+```text
+String must have 1 Number.
+String length should be at least 8.
+```
+
+### 35. Remove Duplicate Words
+
+**Problem:** Remove repeated words while preserving their first occurrence.
+
+**Input**
+
+```text
+Python Exercises Practice Solution Exercises
+```
+
+**Output**
+
+```text
+Python Exercises Practice Solution
+```
+
+### 36. Remove Punctuation Marks
+
+**Problem:** Remove punctuation symbols from a given string.
+
+**Input**
+
+```text
+Remove. punctuations @from a% given string?
+```
+
+**Output**
+
+```text
+Remove punctuations from a given string
+```
+
+---
+
+## 🛠️ Technologies & Concepts
+
+| Technology           | Purpose                        |
+| :------------------- | :----------------------------- |
+| Python 3             | Programming language           |
+| String Methods       | String manipulation            |
+| Lists & Dictionaries | Data handling                  |
+| Loops & Conditions   | Logical operations             |
+| Functions            | Code reusability               |
+| Slicing              | String reversal and extraction |
+
+## 🎯 Learning Goals
+
+- Develop strong Python fundamentals.
+- Understand string indexing and slicing.
+- Practice built-in string methods.
+- Improve logical and analytical thinking.
+- Learn to write readable and reusable code.
+
+## 📈 Progress Tracker
+
+| Section                    |  Status  |
+| :------------------------- | :------: |
+| Basic String Operations    |    0/9   |
+| Reversal & Case Conversion |    0/8   |
+| Cleaning & Manipulation    |   0/11   |
+| Searching & Comparison     |    0/5   |
+| Validation & Advanced      |    0/3   |
+| **Overall**                | **0/36** |
+
+---
+
+\<p align="center">
+&#x20; \<b>「 Consistency turns code into skill. 」\</b>
+&#x20; \<br/>
+&#x20; \<br/>
+&#x20; Made with ❤️ and Python
+&#x20; \<br/>
+&#x20; \<b>Happy Coding! 🐍\</b>
+\</p>
